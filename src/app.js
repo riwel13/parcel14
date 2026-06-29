@@ -35,3 +35,5 @@ const array2 = [
 Promise.race(array2)
 .then(res => console.log(res))
 .catch(error => console.log(error))
+
+//
