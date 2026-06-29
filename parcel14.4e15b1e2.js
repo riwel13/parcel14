@@ -1,0 +1,2 @@
+function e(e,o){return new Promise(n=>{setTimeout(()=>n(e),o)})}function o(e){let o=Math.floor(4001*Math.random())+1e3;return new Promise(n=>{setTimeout(()=>n(e),o)})}Promise.all([e("1",1e3),e("2",2e3),e("3",3e3),e("4",4e3),e("5",5e3)]).then(e=>console.log(e)).catch(e=>console.log(e)),Promise.race([o("1"),o("2"),o("3"),o("4"),o("5")]).then(e=>console.log(e)).catch(e=>console.log(e));
+//# sourceMappingURL=parcel14.4e15b1e2.js.map
